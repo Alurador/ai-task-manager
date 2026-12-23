@@ -8,9 +8,9 @@
 - Скрипт экспорта: Python (psycopg2)
 
 ## Структура
-- `server/` — REST API (Node.js + Express)
-- `client/` — интерфейс на React
-- `scripts/` — Python-скрипт экспорта в CSV
+- `server/` - REST API (Node.js + Express)
+- `client/` - интерфейс на React
+- `scripts/` - Python-скрипт экспорта в CSV
 
 ## Запуск
 
